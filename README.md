@@ -52,8 +52,7 @@ This project is mainly developed for learning and demonstration purposes. It doe
 If I continue working on this project, I would like to add a proper database, user login, an admin panel, online payments, and real-time booking availability.
 
 ## Developed By
-Manjil Shrestha
 
-**[Your Name]**
+Manjil Shrestha
 
 Web Development Project – 2026
